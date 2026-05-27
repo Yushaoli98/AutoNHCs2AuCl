@@ -93,6 +93,7 @@ def process_row(row_dict: dict, config: Config) -> dict:
                 carb_xyz, coords, elems,
                 mol=nhc_opt, carb_idx=carb_idx,
                 num_dirs=config.num_dirs,
+                au_c_dist=config.au_c_dist,
             )
         except Exception:
             logger.debug("Direction selection failed for %s, using [0,0,1]", mol_id)
